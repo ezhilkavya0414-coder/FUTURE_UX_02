@@ -1,0 +1,18 @@
+CareerConnect – Figma Prototype
+
+Project: CareerConnect
+Task: Future Interns – Task 2
+Domain: UI/UX Design
+
+Figma Design Link:
+https://www.figma.com/make/mmgyD4I5SykCQD7xgP0mLt/CareerConnect-Booking-App?t=56X14UHmOKuvRegL-20&fullscreen=1&code-node-id=0-6
+
+Description:
+This Figma project contains the UI design and prototype for the CareerConnect career consultation appointment booking platform.
+
+The design includes:
+- Home / Onboarding
+- Login / Sign Up
+- Career Consultant Selection
+- Date & Time Slot Booking
+- Appointment Confirmation
